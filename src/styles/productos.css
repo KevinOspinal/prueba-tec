@@ -1,0 +1,108 @@
+/* contenedor de sección (si tienes un bg global ya hecho, puedes quitarlo) */
+.productos-section {
+  /* background stays from parent hero design; si quieres añadir overlay ligero: */
+  /* background: rgba(255,255,255,0.03); */
+}
+
+/* tarjeta: quitamos borde por defecto y hacemos el layout como el mockup */
+.product-card {
+  background: transparent;
+  border: none;
+  padding-bottom: 0;
+}
+
+/* caja blanca que contiene la imagen */
+.product-image-wrapper {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 28px 20px;
+  min-height: 320px;            /* altura grande como en el mockup */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 40px rgba(7, 15, 25, 0.08); /* sombra suave */
+}
+
+/* imagen dentro de la caja: centrada y con object-fit */
+.product-image {
+  max-height: 260px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* cuerpo de la card (titulo, descripcion, link) alineado a la izquierda */
+.product-card .card-body {
+  background: transparent;
+  padding-top: 18px;
+  padding-left: 0;
+  padding-right: 0;
+  text-align: left;
+}
+
+/* título y link estilo */
+.product-card .card-title {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.product-link {
+  color: #0a6b53;              /* verde oscuro del brand (ajusta si hace falta) */
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+/* flechas estilo redondeado y sombra */
+.custom-prev,
+.custom-next {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(7, 15, 25, 0.12);
+  border: none;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* icono dentro de la burbuja — hacemos el círculo interior oscuro para contraste */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.55); /* círculo oscuro dentro */
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+}
+
+/* posicionamiento más hacia dentro (opcional, ajusta según mockup) */
+.custom-prev {
+  left: 0.5rem;
+}
+.custom-next {
+  right: 0.5rem;
+}
+
+/* Responsive: reducir imagenes y alturas en pantallas pequeñas */
+@media (max-width: 992px) {
+  .product-image-wrapper {
+    min-height: 260px;
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 576px) {
+  .product-image-wrapper {
+    min-height: 220px;
+    padding: 18px;
+  }
+  .custom-prev, .custom-next {
+    width: 38px;
+    height: 38px;
+  }
+}

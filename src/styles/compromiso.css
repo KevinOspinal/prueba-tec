@@ -1,0 +1,104 @@
+.compromiso-section {
+  background: #fff;
+}
+
+/* Iconos dentro de círculo */
+.icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f5e9;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.image-wrapper {
+  position: relative;
+  max-width: 100%;
+}
+
+.main-img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.small-img {
+  position: absolute;
+  bottom: -30px;
+  left: -40px;
+  height: 250px;
+  width: 300px;
+  border-radius: 20% 0%;
+  z-index: 1;
+  object-fit: cover;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.floating-card {
+  position: absolute;
+  top: 30%;
+  right: -45px;
+  background: #ffffff;
+  padding: 20px 16px;
+  width: 160px;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+  transition: transform 0.2s ease;
+}
+
+.icon-style {
+  font-size: 22px;
+  color: black;
+}
+
+/* Ajustes para el botón */
+.btn-success {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.compromiso-section .row {
+  align-items: center;
+}
+
+.text-muted {
+  font-size: 0.9rem;
+}
+
+/* Bloque de estadísticas */
+.stats-section {
+  background: linear-gradient(90deg, #1b2b1f, #1d3d2b);
+  border-radius: 40px 0 40px 0; /* curva como en el diseño */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.stats-section h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.stats-section h3 {
+  font-size: 2rem;
+  color: #9fd356;
+}
+
+.stats-section p {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .stats-section {
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .stats-section h2 {
+    margin-bottom: 1.5rem;
+  }
+}
